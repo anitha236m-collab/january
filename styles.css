@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(65, 70, 71);
+  }
+  h1 {
+    color: rgb(71, 71, 87);
+  }
+  p {
+    color: rgb(242, 242, 244);
+  }
+  .hype{
+    text-align: center;
+
+  }
+  .form{
+    background-color: azure;
+  }
